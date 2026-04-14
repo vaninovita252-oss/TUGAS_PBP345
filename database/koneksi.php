@@ -1,6 +1,6 @@
 <?php
 $host = 'localhost';
-$db   = 'db_buah';
+$db   = 'PBP2026';
 $user = 'root';
 $pass = '';
 
